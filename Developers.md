@@ -1,6 +1,6 @@
 
 # Build
-To build the plugin, you need to have Java 11 or higher and Maven installed on your computer.
+To build the plugin, you need to have Java 8 or higher and Maven installed on your computer.
 Run the following command in the root directory of the project:
 ````
 mvn clean package
