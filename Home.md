@@ -27,3 +27,12 @@ For report a bug or support:
 ✓ Spawn Protection 
 
 ✓ Worldguard support (coming soon...)
+
+
+# Dependencies
+None! It's higly suggested to use LuckPerms to manage the players' permissions.
+
+# Data Collection
+The plugin uses [bStats](https://bStats.org) to collect anonymous data about the plugin's usage. You can disable it in ``plugins/bStats/config.yml``.
+
+
