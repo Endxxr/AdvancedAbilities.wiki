@@ -1,5 +1,5 @@
 # AdvancedAbilities
-> Supported versions: 1.7-1.20.1
+> Supported versions: 1.7.10-1.20.1
 
 Welcome to the beginning of AdvancedAbilities Wiki. Here you'll find the full list of features, command and permission.
 
@@ -14,7 +14,7 @@ For report a bug or support:
 # Features
 ✓ Fully customizable
 
-✓ 17 abilities ready to use on install
+✓ 18 abilities ready to use on install
 
 ✓ User friendly 
 
