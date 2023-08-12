@@ -26,8 +26,7 @@ For report a bug or support:
 
 ✓ Spawn Protection 
 
-✓ Worldguard support (coming soon...)
-
+✓ [WorldGuard support](https://github.com/Endxxr/AdvancedAbilities/wiki/WorldGuard)
 
 # Dependencies
 None! It's higly suggested to use LuckPerms to manage the players' permissions.
